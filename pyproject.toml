@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Correct, spec-compliant Active Directory password change, reset, and policy read over SAMR, Netlogon, LSA, Kerberos, and LDAP — including the AES paths impacket lacks."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.11,<3.15"
+requires-python = ">=3.11,<3.16"
 authors = [{ name = "StrongWind1" }]
 keywords = [
   "active-directory",
@@ -30,6 +30,7 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Topic :: Security",
 ]
 dependencies = ["impacket", "pycryptodome", "rich"]
